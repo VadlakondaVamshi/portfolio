@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vadlakonda Vamshi | Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <nav>
+        <div class="logo">Vamshi</div>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section id="home" class="hero">
+
+        <div class="hero-content">
+
+            <h3>Hello, I'm</h3>
+
+            <h1>Vadlakonda <span>Vamshi</span></h1>
+
+            <h2><span class="typing"></span></h2>
+
+            <p>
+                Passionate about Python, Machine Learning,
+                NLP, Web Development and Problem Solving.
+                Building innovative software solutions and
+                continuously learning modern technologies.
+            </p>
+
+            <div class="buttons">
+                <a href="#projects" class="btn">View Projects</a>
+
+                <a href="Vadlakonda_Vamshi_Professional_Resume.pdf"
+                    download class="btn btn-outline">
+                    Resume
+                </a>
+            </div>
+
+            <div class="social-icons">
+
+                <a href="https://github.com/VadlakondaVamshi"
+                    target="_blank">
+                    <i class="fab fa-github"></i>
+                </a>
+
+                <a href="https://www.linkedin.com/in/vamshi-vadlakonda-abb993332/"
+                    target="_blank">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+
+                <a href="mailto:vadlakondavamshi8@gmail.com">
+                    <i class="fas fa-envelope"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="hero-image">
+            <img src=""C:\Users\vamshi\OneDrive\Pictures\Documents\IMG-20251007-WA0066.jpg"" alt="Vamshi">
+        </div>
+
+    </section>
+
+    <section id="about">
+
+        <h2 class="title">About Me</h2>
+
+        <div class="card">
+
+            <p>
+                I am a Computer Science Engineering student
+                with strong skills in Python, Machine Learning,
+                HTML, CSS and Problem Solving.
+
+                I enjoy developing innovative projects,
+                exploring Artificial Intelligence,
+                and building impactful applications that
+                solve real-world problems.
+            </p>
+
+        </div>
+
+    </section>
+
+    <section id="skills">
+
+        <h2 class="title">Skills</h2>
+
+        <div class="skills-grid">
+
+            <div class="skill-card">Python</div>
+            <div class="skill-card">Machine Learning</div>
+            <div class="skill-card">HTML</div>
+            <div class="skill-card">CSS</div>
+            <div class="skill-card">C Programming</div>
+            <div class="skill-card">Git & GitHub</div>
+            <div class="skill-card">Problem Solving</div>
+            <div class="skill-card">NLP</div>
+
+        </div>
+
+    </section>
+
+    <section id="education">
+
+        <h2 class="title">Education</h2>
+
+        <div class="card">
+
+            <h3>B.Tech - Computer Science Engineering</h3>
+
+            <p>SR University, Warangal</p>
+
+            <p>CGPA: 8.8 / 10</p>
+
+        </div>
+
+    </section>
+
+    <section id="projects">
+
+        <h2 class="title">Projects</h2>
+
+        <div class="project-grid">
+
+            <div class="project-card">
+                <h3>Document Chat Assistant</h3>
+
+                <p>
+                    NLP-powered assistant that answers questions
+                    from uploaded documents intelligently.
+                </p>
+            </div>
+
+            <div class="project-card">
+                <h3>Cyberbullying Detection</h3>
+
+                <p>
+                    Machine learning model for detecting
+                    harmful and abusive online content.
+                </p>
+            </div>
+
+            <div class="project-card">
+                <h3>Story Generator</h3>
+
+                <p>
+                    AI-based story generation system with
+                    interactive plot control.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section id="contact">
+
+        <h2 class="title">Contact</h2>
+
+        <div class="card">
+
+            <p>
+                <i class="fas fa-envelope"></i>
+                vadlakondavamshi8@gmail.com
+            </p>
+
+            <p>
+                <i class="fas fa-phone"></i>
+                8309082094
+            </p>
+
+            <p>
+                Warangal, Telangana
+            </p>
+
+        </div>
+
+    </section>
+
+    <footer>
+        © 2026 Vadlakonda Vamshi | Portfolio
+    </footer>
+
+    <script>
+
+        const words = [
+            "Python Developer",
+            "Machine Learning Enthusiast",
+            "Web Developer",
+            "Problem Solver"
+        ];
+
+        let i = 0;
+        let j = 0;
+        let currentWord = "";
+        let isDeleting = false;
+
+        function type() {
+
+            currentWord = words[i];
+
+            if (!isDeleting) {
+                document.querySelector(".typing").textContent =
+                    currentWord.substring(0, j++);
+            }
+            else {
+                document.querySelector(".typing").textContent =
+                    currentWord.substring(0, j--);
+            }
+
+            if (j === currentWord.length + 1) {
+                isDeleting = true;
+                setTimeout(type, 1000);
+                return;
+            }
+
+            if (j === 0) {
+                isDeleting = false;
+                i = (i + 1) % words.length;
+            }
+
+            setTimeout(type, isDeleting ? 60 : 120);
+        }
+
+        type();
+
+    </script>
+
+</body>
+</html>
